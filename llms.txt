@@ -15,6 +15,7 @@ Key facts:
 ## Pages
 
 - [Home](https://focusreps.app/): what FocusReps is, how it works, FAQ
+- [Press kit](https://focusreps.app/press/): fact sheet, press release, founder story, photos and screenshots
 - [Blog](https://focusreps.app/blog/): focus, movement, ADHD and exercise snacks for desk workers
 - [Pomodoro for ADHD](https://focusreps.app/blog/pomodoro-for-adhd/): how to adapt the 25/5 rule for an ADHD brain
 
