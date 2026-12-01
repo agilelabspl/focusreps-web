@@ -7,7 +7,6 @@ Key facts:
 - Camera rep counter: on-device pose detection, a rep counts only when shoulders drop well below plank height and come back up
 - Deep Focus: blocks distracting apps during a focus session
 - Stats: weekly push-ups and focus time, Home Screen widget, Game Center leaderboard
-- HealthKit sync: optional, off by default
 - Privacy: no account, no login, no video stored or uploaded
 - Exercises: push-ups in the current version
 - Browser demo: https://focusreps.app/?demo
