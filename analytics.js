@@ -29,7 +29,20 @@
       autocapture: false
     });
     window.posthog.register({ source: 'web.focusreps' });
-    capture('pageview');
+    var refHost = '';
+    try {
+      if (document.referrer) refHost = new URL(document.referrer).hostname.replace(/^www\./, '');
+    } catch (e) { refHost = ''; }
+    var channel = 'direct';
+    if (refHost) {
+      if (refHost === 'focusreps.app') channel = 'internal';
+      else if (/(^|\.)google\./.test(refHost)) channel = 'google';
+      else if (refHost === 'bing.com' || refHost.slice(-9) === '.bing.com') channel = 'bing';
+      else if (refHost === 'chatgpt.com' || refHost === 'chat.openai.com') channel = 'chatgpt';
+      else if (refHost === 'perplexity.ai' || refHost.slice(-14) === '.perplexity.ai') channel = 'perplexity';
+      else channel = 'other';
+    }
+    capture('pageview', { channel: channel, referrer_host: refHost || null });
     if (document.documentElement.getAttribute('data-page') === '404') {
       capture('404', { path: location.pathname, referrer: document.referrer || null });
     }

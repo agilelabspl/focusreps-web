@@ -9,11 +9,12 @@ Key facts:
 - Stats: weekly push-ups and focus time, Home Screen widget, Game Center leaderboard
 - Privacy: no account, no login, no video stored or uploaded
 - Exercises: push-ups in the current version
-- Browser demo: https://focusreps.app/?demo
+- Browser push-up counter: https://focusreps.app/push-up-counter/
 
 ## Pages
 
 - [Home](https://focusreps.app/): what FocusReps is, how it works, FAQ
+- [Push-up counter](https://focusreps.app/push-up-counter/): camera counter in the browser, a rep counts when shoulders drop below plank and come back up, nothing is recorded
 - [Press kit](https://focusreps.app/press/): fact sheet, press release, founder story, photos and screenshots
 - [Blog](https://focusreps.app/blog/): focus, movement, ADHD and exercise snacks for desk workers
 - [Pomodoro for ADHD](https://focusreps.app/blog/pomodoro-for-adhd/): how to adapt the 25/5 rule for an ADHD brain

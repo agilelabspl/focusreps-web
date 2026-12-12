@@ -1292,3 +1292,71 @@ details p {
     margin: 0;
   }
 }
+
+/* Focus block on the Pomodoro article. Sits above the essay. */
+.focus-timer {
+  border: 2px solid var(--ink);
+  padding: 24px;
+  margin: 0 0 32px;
+  background: var(--cream-2);
+}
+.focus-timer-kicker {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--orange-dark);
+}
+.focus-timer-phase {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.focus-timer-clock {
+  margin: 4px 0 16px;
+  font-size: clamp(56px, 10vw, 88px);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  font-weight: 700;
+  color: var(--ink);
+}
+.focus-timer-presets,
+.focus-timer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.focus-timer-presets { margin-bottom: 12px; }
+.focus-timer-presets button {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border: 2px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.focus-timer-presets button.is-on {
+  background: var(--ink);
+  color: var(--orange);
+}
+.focus-timer-note {
+  margin: 14px 0 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.page-head p.counter-lead {
+  font-family: var(--sans);
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 42rem;
+  margin: 0 0 24px;
+}
+.counter-start { margin: 0; }

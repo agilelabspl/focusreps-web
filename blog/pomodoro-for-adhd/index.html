@@ -6,11 +6,11 @@
 <meta name="theme-color" content="#f8f7f3" />
 
 <title>Pomodoro for ADHD: What Actually Works (And What Doesn't) · FocusReps</title>
-<meta name="description" content="A plain-English guide to using the Pomodoro Technique with an ADHD brain. The parts that work, the parts that break, and how to adapt the 25/5 rule so it actually sticks." />
+<meta name="description" content="Pomodoro works for many people with ADHD when the block is not locked at 25 minutes of work and 5 minutes of break. If the stock 25/5 dies in the first week, switch the work block to 5, 50, or 90 minutes." />
 <link rel="canonical" href="https://focusreps.app/blog/pomodoro-for-adhd/" />
 
 <meta property="og:title" content="Pomodoro for ADHD: What Actually Works" />
-<meta property="og:description" content="The 25-minute rule works for ADHD until it doesn't. Here's how to adapt it so you finish the session instead of opening Instagram at minute 7." />
+<meta property="og:description" content="Pomodoro works for many people with ADHD when the block is not locked at 25 minutes of work and 5 minutes of break. If 25/5 dies in the first week, switch to 5, 50, or 90 minutes." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://focusreps.app/blog/pomodoro-for-adhd/" />
 <meta property="og:image" content="https://focusreps.app/og-article.png" />
@@ -20,7 +20,7 @@
 <meta property="article:tag" content="pomodoro, adhd, focus, productivity, movement" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Pomodoro for ADHD: What Actually Works" />
-<meta name="twitter:description" content="The 25-minute rule works for ADHD until it doesn't. Here's how to adapt it." />
+<meta name="twitter:description" content="Pomodoro works for many people with ADHD when the block is not locked at 25/5. If it dies in the first week, switch the work block to 5, 50, or 90 minutes." />
 <meta name="twitter:image" content="https://focusreps.app/og-article.png" />
 
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -30,6 +30,7 @@
 
 <link rel="stylesheet" href="../../styles.css" />
 <script src="/analytics.js" defer></script>
+<script src="/focus-timer.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,7 +48,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Pomodoro for ADHD: What Actually Works (And What Doesn't)",
-  "description": "A plain-English guide to using the Pomodoro Technique with an ADHD brain. The parts that work, the parts that break, and how to adapt the 25/5 rule so it actually sticks.",
+  "description": "Pomodoro works for many people with ADHD when the block is not locked at 25 minutes of work and 5 minutes of break. If the stock 25/5 dies in the first week, switch the work block to 5, 50, or 90 minutes.",
   "image": "https://focusreps.app/og-article.png",
   "author": { "@type": "Person", "name": "Pawel Lewinski", "url": "https://focusreps.app" },
   "publisher": {
@@ -124,7 +125,24 @@
 
       <h1>Pomodoro® for ADHD: what actually works <em>(and what doesn't)</em>.</h1>
 
-      <p class="lede">The 25-minute rule gets praised everywhere, and then half the ADHD subreddit says it breaks on them within a week. Both camps are right. Here is what the research says, what Reddit says, and what to change so the timer stops being another thing you quit.</p>
+      <p class="lede">Pomodoro works for many people with ADHD when the block is not locked at 25 minutes of work and 5 minutes of break. If the stock 25/5 dies in the first week, switch the work block to 5, 50, or 90 minutes.</p>
+
+      <section class="focus-timer" id="focus-timer" aria-label="Focus timer">
+        <p class="focus-timer-kicker">Try a block now</p>
+        <p class="focus-timer-phase" id="ft-phase">Work</p>
+        <p class="focus-timer-clock" id="ft-clock">25:00</p>
+        <div class="focus-timer-presets" role="group" aria-label="Block length">
+          <button type="button" data-work="5" data-break="5">5 / 5</button>
+          <button type="button" class="is-on" data-work="25" data-break="5">25 / 5</button>
+          <button type="button" data-work="50" data-break="10">50 / 10</button>
+          <button type="button" data-work="90" data-break="20">90 / 20</button>
+        </div>
+        <div class="focus-timer-actions">
+          <button type="button" class="btn" id="ft-start">Start</button>
+          <button type="button" class="btn btn-ghost" id="ft-reset">Reset</button>
+        </div>
+        <p class="focus-timer-note">These four lengths are the ones in this guide. Print the day on the <a href="/tools/adhd-focus-planner/">ADHD focus planner</a>.</p>
+      </section>
 
       <div class="article-meta">
         <span>By <strong>Pawel Lewinski</strong></span>
@@ -330,7 +348,7 @@
     <nav aria-labelledby="ft-try">
       <h3 id="ft-try">Try it free</h3>
       <ul>
-        <li><a href="/?demo">Push-up counter in your browser</a></li>
+        <li><a href="/push-up-counter/">Push-up counter in your browser</a></li>
         <li><a href="/#how">How it works</a></li>
         <li><a href="/#showcase">Inside the app</a></li>
         <li><a href="/#science">The science behind FocusReps</a></li>
